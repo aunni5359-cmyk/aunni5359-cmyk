@@ -17,8 +17,6 @@
 
 # 📊 GitHub Stats
 <a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Adithyan%20B&theme=dark&hide_border=false&include_all_commits=false&count_private=false" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adithyan%20B&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
 </a>
 <br/>
 <img src="https://nirzak-streak-stats.vercel.app/?user=Adithyan%20B&theme=dark&hide_border=false" />
